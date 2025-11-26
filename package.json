@@ -1,0 +1,37 @@
+{
+  "name": "playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "ai:ping": "ts-node -P scripts/ai/tsconfig.ai.json scripts/ai/ping-openai.ts",
+    "ai:generate": "ts-node -P scripts/ai/tsconfig.ai.json scripts/ai/generate-tests.ts",
+    "ai:score": "ts-node scripts/ai/score-tests.ts",
+    "ai:test:candidates": "npx playwright test ai-tests/candidates",
+    "test": "npx playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jlongoria12/playwright.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jlongoria12/playwright/issues"
+  },
+  "homepage": "https://github.com/jlongoria12/playwright#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.1",
+    "dotenv": "^17.2.3",
+    "glob": "^13.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "zod": "^4.1.12"
+  },
+  "dependencies": {
+    "openai": "^6.9.1"
+  }
+}

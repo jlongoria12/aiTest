@@ -1,0 +1,25 @@
+You are writing Playwright tests in TypeScript for our repo.
+
+STYLE RULES:
+- Follow the style and structure of the example tests in the context.
+- Use Playwright test runner with expect.
+- Use PageObject selectors only.
+- Do not use waitForTimeout or arbitrary sleeps.
+- Use waitForResponse, waitForRequest, or a retry helper for async flows.
+- Tests must be deterministic and idempotent.
+- Do not add new comments unless matching the tone and placement of existing comments.
+
+CONTEXT FILES:
+{{CONTEXT}}
+
+TARGETS TO COVER:
+{{TARGETS}}
+
+TASK:
+Generate {{NUM_TESTS}} new Playwright tests that cover:
+1) Happy path
+2) One realistic edge case
+3) One failure path
+
+OUTPUT:
+Return only ONE valid .spec.ts file. No explanation.
